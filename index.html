@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+	<head> 
+		
+		<!--Metadatos-->
+		<meta charset="utf-8">
+		<meta name="author" content="Asiel Hernandez Gonzalez">
+		<meta name="description" content="Portafolio">
+		<meta name="keywords" content="HTML, CSS, TI, Estudiante">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+
+		<!--Titulo-->
+		<title>Asiel Hernandez Gonzalez | Alumno </title>
+
+		<!--Icon-->	
+		<link rel="icon" type="image/x-icon" href="imagenes/avatar.png.png">
+	
+		<!--Bootstrap-->
+		<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+		
+		<!--Iconos de bootstrap-->
+		<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+		<!--CSS-->
+		<link href="style.css" rel="stylesheet">
+	
+		<!--fuente google fonts-->
+
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Rubik+Dirt&display=swap" rel="stylesheet">
+	</head>
+
+	<body>
+		<!--Barra de navegacion-->
+		<nav class="navbar navbar-expand-md bg-body-tertiary">
+			<div class="container-fluid">
+				<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-toggler" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+					<span class="navbar-toggler-icon"></span>
+				</button>
+				<div class="collapse navbar-collapse" id="navbar-toggler">
+					<a class="navbar-brand" href="#">
+						<img src="imagenes/avatar.png.png" width="50" alt="Logo de la pagina">
+					</a>
+					<ul class="navbar-nav d-flex justify-content-center align-items-center">
+						<li class="nav-item">
+							<a class="nav-link active" aria-current="page" href="#sobre-mi">Sobre mi</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#experiencia">Proyectos</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#proyectos">Experiencia</a>
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="#contacto">Contacto</a>
+						</li>
+					</ul>
+					</div>
+			</div>
+		</nav>
+
+		<!--Seccion Hero-->
+		<section class="hero align-items-stretch">
+			<div class="hero-principal d-flex flex-column justify-content-center aligt-items-center"> 
+				<img class="hero-perfil" src="imagenes/Persona 3.png" alt="perfil">
+				<h1>Hola, Soy Asiel Hernandez Gonzalez</h1>
+				<h2>Estudiante de educacion superior</h2>
+			</div>
+			<div class="hero-inferior">
+				<img class="hero-inferior-imagen img-fluid" src="imagenes/lap.svg" alt="inferior">
+			</div>
+
+		</section>
+
+		<!--Sobre mi-->
+		<section id="sobre-mi" class="sobre-mi seccion-oscura">
+			<div class="contenedor"> 
+				<h2 class="seccion-titulo">Conoce a Asiel</h2>
+				<p class="sección-texto">Soy estudiante de nivel superior, en la Universidad Tecnologica del Oriente de Michoacan (UTOM), actualmente estoy cursando el septimo cuatrimestre en la carrera de Ingenieria en Desarrollo y Gestion de Software (IDGS)</p>
+			</div>
+		</section>
+
+		<!--Experiencia-->
+		<section id="experiencia" class="experiencia seccion-clara">
+			<div class="container text-center">
+				<div class="row">
+				<!--Proyectos-->	
+					<div class=" columna col-12 col-md-4">
+						<i class="bi bi-laptop"></i>	
+						<p class="experiencia-titulo">Proyectos</p>
+						<p>Hasta ahora los proyectos que he realizado en el transcurso de estos 2 años, han sido: una pagina web en Tercer cutrimestre, en cuarto cuatrimestre como proyecto final unir las materias de Diseño de Aplicaciones (Dapps) y Principios de IOT (Internet de las Cosas), en quinto cuatrimestre desarrolle en equipo la union de un servicio web y aplicacion por medio del marco de desarrollo de codigo "React Native" y en sexto cuatrimestre (TSU) realice un chatbot que ayudara a la empresa Order Express, en la respuesta en la atencion a clientes</p>
+						
+						<div class="badges-contenedor">
+							<span class="badge text-bg-primary">Programación Java</span>
+							<span class="badge text-bg-secondary">Aplicaciones móviles</span>
+						</div>
+					</div>
+
+				<!--Experiencia-->
+				<div class=" columna col-12 col-md-4">
+					<i class="bi bi-laptop"></i>	
+					<p class="experiencia-titulo"> Experiencia</p>
+					<p>En mi experiencia he aprendido armar y desarmar una computadora, la creacion de programas en java con el software de Eclipse IDE, realizar en Internet de las Cosas (IOT) realizar circuito funcionales y la creacion de paginas web, aplicaciones moviles por medio de Visual Studio Code</p>
+					
+					<div class="badges-contenedor">
+						<span class="badge text-bg-primary">Desarrollo Web</span>
+						<span class="badge text-bg-success">Circuitos IoT </span>
+					</div>
+				</div>
+				<!--Generales-->
+				<div class=" columna col-12 col-md-4">
+					<i class="bi bi-laptop"></i>	
+					<p class="experiencia-titulo"> Generales</p>
+					<p>Asiel Hernandez Gonzalez, Con titulo de nivel tecnico superior universitario (TSU), Maravatio/Michoacan, el enfoque en mi carrera es la creacion, el diseño de aplicaciones web y movil funcionales </p>
+					
+					<div class="badges-contenedor">
+						<span class="badge text-bg-primary">Desarrollo de sitios web y aplicaciones funcionales</span>
+						<span class="badge text-bg-secondary">Union entre Dapps y IOT</span>
+						<span class="badge text-bg-success">Creacion de chatbot</span>
+					</div>
+				</div>
+				</div>
+			</div>
+		</section>
+
+		<!--Proyectos-->
+		<section class="proyectos-recientes seccion-clara d-flex flex-column"> 
+			<h1 class="seccion-titulo">Mis proyectos</h1>
+			<h2 class="seccion-descripcion">Proyectos generales desarrollados</h2>
+		
+			<!--Galeria-->	
+
+			<div class="container text-center proyectos-contenedor">
+			<div class="row">
+				
+				<!-- inicia proyecto 1-->
+				<div class="col-12 col-med-6 col-lg-4">
+					<div class="proyecto">
+					<img src="imagenes/1P.png.jpg" alt="Proyecto 1">
+					<div class="overlay">
+						<p>Proyecto 1</p>
+						<div class="iconos-contenedor">
+							<a href="https://drive.google.com/file/d/1tpEEuxveB5EgEOQDX19KKD18pxTz69qQ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" >
+								<i class="bi bi-folder2-open"></i>
+							</a>
+							<a href="https://wwww.freecodecamp.org target="_blank" rel="noopener noreferrer">
+								<i class="bi bi-laptop"></i>
+							</a>
+						</div>
+					</div>
+					</div>				
+				</div> 
+				<!--prouyecto 1 FIN-->
+
+				<!-- inicia proyecto 2-->
+				<div class="col-12 col-med-6 col-lg-4">
+					<div class="proyecto">
+					<img src="imagenes/2P.png.jpg" alt="Proyecto 1">
+					<div class="overlay">
+						<p>Proyecto 2</p>
+						<div class="iconos-contenedor">
+							<a href="https://drive.google.com/file/d/1DvvuLDKjG7OK0GhnsNknfF3FZmx9LvzZ/view?usp=drive_link" target="_blank" rel="noopener noreferrer" >
+								<i class="bi bi-folder2-open"></i>
+							</a>
+							<a href="https://wwww.freecodecamp.org target="_blank" rel="noopener noreferrer">
+								<i class="bi bi-laptop"></i>
+							</a>
+						</div>
+					</div>
+					</div>				
+				</div> 
+				<!--proyecto 2 FIN-->
+			
+				<!-- inicia proyecto 3-->
+				<div class="col-12 col-med-6 col-lg-4">
+					<div class="proyecto">
+					<img src="imagenes/3P.png.jpg" alt="Proyecto 1">
+					<div class="overlay">
+						<p>Proyecto 3</p>
+						<div class="iconos-contenedor">
+							<a href="https://drive.google.com/file/d/1ruiA1v0F8C0XRo7jGe_rlqGyQ2OBJuZW/view?usp=drive_link" target="_blank" rel="noopener noreferrer" >
+								<i class="bi bi-folder2-open"></i>
+							</a>
+							<a href="https://wwww.freecodecamp.org target="_blank" rel="noopener noreferrer">
+								<i class="bi bi-laptop"></i>
+							</a>
+						</div>
+					</div>
+					</div>				
+				</div> 
+				<!--prouyecto 3 FIN-->				
+
+				<!-- inicia proyecto 4-->
+				<div class="col-12 col-med-6 col-lg-4">
+					<div class="proyecto">
+					<img src="imagenes/4P.png.jpg" alt="Proyecto 1">
+					<div class="overlay">
+						<p>Proyecto 4</p>
+						<div class="iconos-contenedor">
+							<a href="https://drive.google.com/file/d/1psDoJ3YnxjPRUkf2M7mL-I1DYJULjIbU/view?usp=drive_link" target="_blank" rel="noopener noreferrer" >
+								<i class="bi bi-folder2-open"></i>
+							</a>
+							<a href="https://wwww.freecodecamp.org target="_blank" rel="noopener noreferrer">
+								<i class="bi bi-laptop"></i>
+							</a>
+						</div>
+					</div>
+					</div>				
+				</div> 
+				<!--prouyecto 4 FIN-->
+
+				<!-- inicia proyecto 5-->
+				<div class="col-12 col-med-6 col-lg-4">
+					<div class="proyecto">
+					<img src="imagenes/5P.png.jpg" alt="Proyecto 1">
+					<div class="overlay">
+						<p>Proyecto 5</p>
+						<div class="iconos-contenedor">
+							<a href="https://drive.google.com/file/d/18QcbVj0K0nnVtiEzUCI3k0tPb1fXiekR/view?usp=drive_link" target="_blank" rel="noopener noreferrer" >
+								<i class="bi bi-folder2-open"></i>
+							</a>
+							<a href="https://wwww.freecodecamp.org target="_blank" rel="noopener noreferrer">
+								<i class="bi bi-laptop"></i>
+							</a>
+						</div>
+					</div>
+					</div>				
+				</div> 
+				<!--prouyecto 5 FIN--> 
+
+				
+			</div>	
+			<a href="https://drive.google.com/drive/folders/1LEE5odHZ1AHBoWs3Qzk-nSouQQe-XB00" target="_blank" rel="noopener noreferrer"></a>
+			<button type="button" class="btn btn-outline-info">
+				Ver más proyectos 
+				<i class="bi bi-arrow-right-circle-fill"></i>
+			</button>
+
+		</section>
+
+		<!--ARTICULOS-->
+		<section class="articulos justify-content-start">
+			<h1 class="seccion-titulo texto-negro">Articulos</h1>
+			<div class="card">
+				<div class="card-header">
+				  Más recientes
+				</div>
+				<ul class="list-group list-group-flush">
+					<a href="https://www.chetu.com/es/solutions/mobile.php?" target="_blank" rel="noopener noreferrer">
+						<li class="list-group-item">Diseño de aplicaciones</li>
+					</a>
+					
+					<a href="https://www.redhat.com/es/topics/cloud-native-apps/what-is-service-oriented-architecture" target="_blank" rel="noopener noreferrer">
+						<li class="list-group-item">Aplicaciones web orientada a servicios</li>
+					</a>
+
+					<a href="https://www.redhat.com/es/topics/internet-of-things/what-is-iot" target="_blank" rel="noopener noreferrer">
+						<li class="list-group-item">Principios de IOT (Internet de las Cosas)</li>
+					</a>
+
+					<a href="https://www.northware.mx/blog/desarrollo-multiplataforma/" target="_blank" rel="noopener noreferrer">
+						<li class="list-group-item">Desarrollo movil multiplataforma</li>
+					</a>
+
+					<a href="https://cloud.google.com/learn/what-is-a-cloud-database?hl=es-419" target="_blank" rel="noopener noreferrer">
+						<li class="list-group-item">Bases de Datos para Computo en la Nube</li>
+					</a>
+
+					<a href="https://www.universitatcarlemany.com/actualidad/blog/estructura-datos/" target="_blank" rel="noopener noreferrer">
+						<li class="list-group-item">Estructura de datos</li>
+					</a>
+				</ul>
+			  </div>
+			  
+			  <a href="https://github.com/" target="_blank" rel="noopener noreferrer"></a>
+			  <button type="button" class="btn btn-outline-info">
+				  Ver más artículos 
+				  <i class="bi bi-arrow-right-circle-fill"></i>
+			  </button>
+			</section>
+
+
+			<!--TESTIMONIOS-->
+			  <section class="testimonios seccion-clara">
+				<h1 class="seccion-titulo">Testimonios</h1>
+    <h2 class="seccion-descripcion">Lo que dicen sobre mi trabajo</h2>
+    
+    <!--Carrucel-->
+    <div id="testimonios-carrusel" class="carousel carousel-dark slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="container">
+                    <img class="testimonio-imagen rounded-circle" src="imagenes/Persona 2.png" alt="Profesor universitario">
+                  <p class="testimonio-texto">Como doctora en proyectos, he seguido de cerca el progreso de Asiel. Su pequeño proyecto de integración de Internet de las Cosas (IOT) con Diseño de apps (Dapps) mostró un nivel de madurez técnica para un estudiante.</p>
+			<div class="testimonio-info">
+			    <p class="cliente">Ana Karen Camacho Rodriguez</p>
+			     <p class="cargo">Doctora en proyectos (DP)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+					<button class="carousel-control-prev" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="prev">
+					  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+					  <span class="visually-hidden">Anterior</span>
+					</button>
+					<button class="carousel-control-next" type="button" data-bs-target="#testimonios-carrusel" data-bs-slide="next">
+					  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+					  <span class="visually-hidden">Siguiente</span>
+					</button>
+				  </div>
+		</section>
+
+		<!--Contacto-->
+		<section class="contacto seccion-oscura">
+			<div class="container">
+				<div class="container text-center rectangulo d-flex justify-content-evenly">
+					<div class="row">
+						<div class="col-12 col-med-4 seccion-titulo">
+							!Hablemos!
+						</div>
+						<div class="col-12 col-med-4 descripcion">
+							Contactame 
+						</div>
+						<div class="col-12 col-med-4">
+							<a href="mailto:mti.crak44@gmail.com"> 
+								<button type="button">
+									Contacto
+									<i class="bi bi-envelope-check-fill"></i>
+								</button>
+							</a>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!--Pie de pagina-->
+		<footer class="seccion-oscura d-flex flex-column align-items-center justify-content-center">
+			<img class="footer-logo" src="imagenes/lap.svg" alt="portafolio">
+			<p class="footer-texto text-center">Aprendiendo con entusiasmo</p>
+			 <div class="iconos-redes-sociales d-flex flex-wrap align-items-center justify-content-center ">
+
+				<a href="https://www.facebook.com/profile.php?id=100074595021803" target="_blank" rel="noopener noreferrer" >
+					<i class="bi bi-facebook"></i>
+				</a>
+
+				<a href="https://www.instagram.com/5p1d3r_hun73r?igsh=MTUwN3RmM3pubzQxZg==" target="_blank" rel="noopener noreferrer" >
+					<i class="bi bi-instagram"></i>
+				</a>
+			 </div>
+			 <div class="derechos-de-autor"> Creado por Asiel Hernandez Gonzalez (2025)</div>
+		</footer>
+
+				<!--JAVA-->
+		<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL" crossorigin="anonymous"></script>
+	
+	
+<!-- ==============================
+     PANEL DE ACCESIBILIDAD
+     ============================== -->
+<div id="panel-accesibilidad" class="accesibilidad-panel" aria-label="Opciones de accesibilidad">
+  <h3 class="visually-hidden">Controles de accesibilidad</h3>
+  
+  <!-- Botón alto contraste -->
+  <button id="btn-contraste" class="btn-accesibilidad" aria-pressed="false" aria-label="Activar alto contraste">
+     Contraste
+  </button>
+  
+  <!-- Botones tamaño de texto -->
+  <button id="btn-aumentar" class="btn-accesibilidad" aria-label="Aumentar tamaño de texto">A+</button>
+  <button id="btn-disminuir" class="btn-accesibilidad" aria-label="Disminuir tamaño de texto">A-</button>
+
+  <!-- Botón lector de voz -->
+  <button id="btn-leer" class="btn-accesibilidad" aria-label="Leer contenido en voz alta">
+    🔊 Leer
+  </button>
+</div>
+
+<!-- ==============================
+     SCRIPTS DE ACCESIBILIDAD
+     ============================== -->
+<script>
+  // --- Alto contraste ---
+  const btnContraste = document.getElementById('btn-contraste');
+  btnContraste.addEventListener('click', () => {
+    document.body.classList.toggle('alto-contraste');
+    const activo = document.body.classList.contains('alto-contraste');
+    btnContraste.setAttribute('aria-pressed', activo);
+  });
+
+  // --- Aumentar y disminuir tamaño de texto ---
+  let tamañoTexto = 100;
+  document.getElementById('btn-aumentar').addEventListener('click', () => {
+    tamañoTexto = Math.min(tamañoTexto + 10, 150);
+    document.body.style.fontSize = tamañoTexto + '%';
+  });
+
+  document.getElementById('btn-disminuir').addEventListener('click', () => {
+    tamañoTexto = Math.max(tamañoTexto - 10, 80);
+    document.body.style.fontSize = tamañoTexto + '%';
+  });
+
+  // --- Lector de voz ---
+  const btnLeer = document.getElementById('btn-leer');
+  btnLeer.addEventListener('click', () => {
+    const texto = document.querySelector('main')?.innerText || document.body.innerText;
+    const msg = new SpeechSynthesisUtterance(texto);
+    msg.lang = 'es-MX';
+    window.speechSynthesis.speak(msg);
+  });
+</script>
+
+
+	</body>
+		
+</html>

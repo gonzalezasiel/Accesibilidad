@@ -1,0 +1,37 @@
+Imports System.Windows.Forms
+
+Public Class FormularioPrincipal
+    ' Esta es la clase principal del formulario
+
+    ' El método principal que se ejecuta al iniciar la aplicación
+    Public Shared Sub Main()
+        ' Crear una instancia del formulario
+        Dim formulario As New FormularioPrincipal()
+
+        ' Iniciar la aplicación y mostrar el formulario
+        Application.Run(formulario)
+    End Sub
+
+    ' Constructor del formulario
+    Public Sub New()
+        ' Configuración inicial del formulario
+        Me.Text = "Ejemplo VB.NET"
+
+        ' Crear un botón
+        Dim boton As New Button()
+        boton.Text = "Haz clic"
+        boton.Location = New System.Drawing.Point(50, 50)
+
+        ' Asociar el método ManejarClicBoton al evento Click del botón
+        AddHandler boton.Click, AddressOf ManejarClicBoton
+
+        ' Agregar el botón al formulario
+        Me.Controls.Add(boton)
+    End Sub
+
+    ' Método que se ejecuta cuando se hace clic en el botón
+    Private Sub ManejarClicBoton(sender As Object, e As EventArgs)
+        ' Mostrar un mensaje en una caja de mensaje
+        MessageBox.Show("¡Hola, has hecho clic en el botón!", "Mensaje", MessageBoxButtons.OK, MessageBoxIcon.Information)
+    End Sub
+End Class
